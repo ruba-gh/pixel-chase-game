@@ -39,4 +39,4 @@ Built with clean, responsive design using **HTML, CSS, and vanilla JavaScript**.
 ## 📌 Setup Instructions
 1. Clone this repo:
    ```bash
-   git clone https://github.com/yourusername/pixel-chase-game.git
+   git clone https://github.com/ruba-gh/pixel-chase-game.git
